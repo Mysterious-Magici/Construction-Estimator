@@ -287,7 +287,7 @@ It also provides practical experience with:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**AKASH KARMAKAR**
 
 Built as a MERN Stack project for learning and practical application development.
 
