@@ -125,6 +125,13 @@ verify before placing material orders.
   Vercel, Netlify, or any static host. Update the API base URL in
   `src/services/api.js` (or set up a reverse proxy) to point at your deployed
   backend instead of the local Vite proxy.
+
+### Netlify
+
+The repository includes a root `netlify.toml` that builds the Vite app from
+`frontend/`, publishes `frontend/dist`, and redirects browser routes to the
+React entry point. Link the repository to Netlify and deploy without adding
+dashboard build settings.
 =======
 # Construction Estimator
 
