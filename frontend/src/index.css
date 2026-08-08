@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+@layer components {
+  .input {
+    @apply w-full rounded border border-concrete-200 px-3 py-2 text-sm font-mono text-blueprint-900 focus:border-blueprint-600 focus:ring-0;
+  }
+}
+
+@layer utilities {
+  .grid-bg {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .grid-bg-light {
+    background-image: linear-gradient(rgba(11, 37, 69, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 37, 69, 0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .stamp-border {
+    border: 2px dashed rgba(11, 37, 69, 0.25);
+  }
+}
+
+/* Visible keyboard focus for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #f2b705;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
